@@ -371,7 +371,7 @@ src="https://www.facebook.com/tr?id=1156776423756503&amp;ev=PageView&amp;noscrip
       <a href="#adopt">Adopting AI</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn primary cta" href="mailto:info@appdaddy.co?subject=Book%20a%20call&amp;body=Hi%20AppDaddy%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%2020-minute%20call.%0D%0A%0D%0ABusiness%3A%20%0D%0AWhat%20we%27d%20like%20AI%20to%20help%20with%3A%20%0D%0ABest%20days%20and%20times%3A%20%0D%0APhone%20(optional)%3A%20%0D%0A">Book a call</a>
+    <a class="btn primary cta" href="https://calendar.app.google/KJtep1DvJUbC1VJdA" target="_blank" rel="noopener">Book a call</a>
   </div>
 </header>
 
@@ -382,7 +382,7 @@ src="https://www.facebook.com/tr?id=1156776423756503&amp;ev=PageView&amp;noscrip
         <h1>40 years of writing software. <span>Now AI writes it with&nbsp;us.</span></h1>
         <p>We've built software through every shift since the 1980s: the web, mobile, the cloud. AI is the biggest one yet. It changes what's possible, how fast it gets built, and what it costs. We'll help your business make the move into this new way of building systems, with the judgment that only decades of experience bring.</p>
         <div class="btns">
-          <a class="btn primary" href="mailto:info@appdaddy.co?subject=Book%20a%20call&amp;body=Hi%20AppDaddy%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%2020-minute%20call.%0D%0A%0D%0ABusiness%3A%20%0D%0AWhat%20we%27d%20like%20AI%20to%20help%20with%3A%20%0D%0ABest%20days%20and%20times%3A%20%0D%0APhone%20(optional)%3A%20%0D%0A">Book a call</a>
+          <a class="btn primary" href="https://calendar.app.google/KJtep1DvJUbC1VJdA" target="_blank" rel="noopener">Book a call</a>
           <a class="btn ghost" href="#evolution">See how we got here</a>
         </div>
       </div>
@@ -590,7 +590,7 @@ src="https://www.facebook.com/tr?id=1156776423756503&amp;ev=PageView&amp;noscrip
         <p style="margin-top:20px;max-width:52ch">Tell us a little about your business and where things feel slow. We'll reply within one business day with ideas on where AI could help.</p>
       </div>
       <div>
-        <a class="btn primary book" href="mailto:info@appdaddy.co?subject=Book%20a%20call&amp;body=Hi%20AppDaddy%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%2020-minute%20call.%0D%0A%0D%0ABusiness%3A%20%0D%0AWhat%20we%27d%20like%20AI%20to%20help%20with%3A%20%0D%0ABest%20days%20and%20times%3A%20%0D%0APhone%20(optional)%3A%20%0D%0A">Book a 20-minute call</a>
+        <a class="btn primary book" href="https://calendar.app.google/KJtep1DvJUbC1VJdA" target="_blank" rel="noopener">Book a 20-minute call</a>
         <p class="or">or email us directly</p>
         <a class="mail" href="mailto:info@appdaddy.co">info@appdaddy.co</a>
         <p class="where"><a href="tel:+16133406481">+1 613 340 6481</a><br>Ontario, Canada</p>
@@ -607,8 +607,8 @@ src="https://www.facebook.com/tr?id=1156776423756503&amp;ev=PageView&amp;noscrip
 </footer>
 
 <script>
-  // Tell Meta when someone reaches out (Book a call, email or phone links)
-  document.querySelectorAll('a[href^="mailto:"],a[href^="tel:"]').forEach(a=>a.addEventListener('click',()=>{
+  // Tell Meta when someone reaches out (booking page, email or phone links)
+  document.querySelectorAll('a[href^="mailto:"],a[href^="tel:"],a[href^="https://calendar.app.google/"]').forEach(a=>a.addEventListener('click',()=>{
     if(window.fbq)fbq('track','Contact',{content_name:a.textContent.trim()});
   }));
   const btn=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
