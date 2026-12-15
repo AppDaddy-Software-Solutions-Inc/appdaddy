@@ -142,7 +142,10 @@
   header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
   .brand{display:flex;align-items:center;text-decoration:none}
   .brand img{display:block;height:52px;width:auto}
-  nav.main{display:flex;gap:28px}
+  nav.main{display:flex;gap:28px;margin-left:auto}
+  .btn.cta{margin-left:28px;padding:10px 18px;font-size:.92rem;white-space:nowrap}
+  .contact .book{font-size:1.05rem;padding:16px 28px}
+  .contact .or{margin:22px 0 4px;color:#9FB3BD;font-size:.95rem}
   nav.main a{color:#C9D4D9;text-decoration:none;font-size:.95rem;font-weight:500}
   nav.main a:hover{color:var(--signal)}
   .menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.25);color:#fff;font:inherit;font-size:.9rem;padding:6px 12px;border-radius:4px;cursor:pointer}
@@ -299,13 +302,18 @@
   .arm .pulse{opacity:0;transform-box:fill-box;transform-origin:center}
   .anim .arm.in .reach{animation:march 1.2s linear infinite}
   @keyframes march{to{stroke-dashoffset:-24}}
-  @media (max-width:900px){
-    body{font-size:17px}
+  @media (max-width:1100px){
     nav.main{display:none;position:absolute;top:76px;left:0;right:0;background:#14212A;box-shadow:0 1px 0 rgba(255,255,255,.08);flex-direction:column;gap:0;padding:8px 28px 20px}
     nav.main.open{display:flex}
     nav.main a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
     .menu-btn{display:block}
     nav.main a::after{display:none}
+    .btn.cta{margin-left:auto;order:2}
+    .menu-btn{order:3;margin-left:12px}
+  }
+  @media (max-width:420px){.btn.cta{padding:8px 12px;font-size:.85rem}.menu-btn{margin-left:8px}}
+  @media (max-width:900px){
+    body{font-size:17px}
     .hero .wrap,.head,.robotics .wrap,.contact .wrap,.venture,.skills{grid-template-columns:1fr}
     .venture{gap:6px}
     .skills{gap:16px}
@@ -342,6 +350,7 @@
       <a href="#adopt">Adopting AI</a>
       <a href="#contact">Contact</a>
     </nav>
+    <a class="btn primary cta" href="mailto:info@appdaddy.co?subject=Book%20a%20call&amp;body=Hi%20AppDaddy%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%2020-minute%20call.%0D%0A%0D%0ABusiness%3A%20%0D%0AWhat%20we%27d%20like%20AI%20to%20help%20with%3A%20%0D%0ABest%20days%20and%20times%3A%20%0D%0APhone%20(optional)%3A%20%0D%0A">Book a call</a>
   </div>
 </header>
 
@@ -553,6 +562,8 @@
         <p style="margin-top:20px;max-width:52ch">Tell us a little about your business and where things feel slow. We'll reply within one business day with ideas on where AI could help.</p>
       </div>
       <div>
+        <a class="btn primary book" href="mailto:info@appdaddy.co?subject=Book%20a%20call&amp;body=Hi%20AppDaddy%2C%0D%0A%0D%0AI%27d%20like%20to%20book%20a%2020-minute%20call.%0D%0A%0D%0ABusiness%3A%20%0D%0AWhat%20we%27d%20like%20AI%20to%20help%20with%3A%20%0D%0ABest%20days%20and%20times%3A%20%0D%0APhone%20(optional)%3A%20%0D%0A">Book a 20-minute call</a>
+        <p class="or">or email us directly</p>
         <a class="mail" href="mailto:info@appdaddy.co">info@appdaddy.co</a>
         <p class="where"><a href="tel:+16133406481">+1 613 340 6481</a><br>Ontario, Canada</p>
       </div>
